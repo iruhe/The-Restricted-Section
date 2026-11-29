@@ -1322,7 +1322,7 @@ div.mystery.header.picture.module h4.heading {
   padding: 1em;
   border-radius: 8px;
   border: 1px solid #dfd9ce;
-  background: transparent !important;
+  background: #f4eee2 !important;
 }
 
 #stat_chart {
@@ -1754,6 +1754,7 @@ dt.warning.tags a:hover {
 
 .statistics.meta.group {
   border: 1px solid #dfd9ce;
+  background: #f4eee2;
   border-radius: 8px;
   margin-bottom: 1em;
 }
