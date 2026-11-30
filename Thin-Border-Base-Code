@@ -1325,11 +1325,6 @@ div.mystery.header.picture.module h4.heading {
   background: #f4eee2 !important;
 }
 
-#stat_chart {
-  border: 1px solid #dfd9ce;
-  border-radius: 8px;
-}
-
 #stat_chart svg > rect {
   display: none;
 }
