@@ -1729,6 +1729,7 @@ form dt {
 
 .bio.module .userstuff {
   border: 6px solid #dfd9ce;
+  background: #f4eee2;
   border-radius: 8px;
   padding: 1em;
 }
