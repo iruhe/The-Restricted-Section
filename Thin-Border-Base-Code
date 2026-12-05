@@ -162,7 +162,7 @@ dd.required p {
   width: 150px;
 }
 
-form.search input[type="text"] {
+#header form.search input[type="text"] {
   border-radius: 0px;
   color: #FFFFFF !important;
   font-size: 85%;
