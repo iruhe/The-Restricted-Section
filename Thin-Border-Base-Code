@@ -168,6 +168,10 @@ dd.required p {
   font-size: 85%;
 }
 
+form.search input[type="text"] {
+  border-radius: 6px;
+}
+
 .search [role="tooltip"],
 .qtip-content {
   border: 1px solid #dfd9ce;
