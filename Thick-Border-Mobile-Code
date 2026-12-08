@@ -110,7 +110,8 @@ dl.meta {
   background-position-y: top;
   background-repeat: no-repeat;
   margin-top: 2em;
-  padding: 11em 1em 0 1em;
+  padding: 9.5em 1em 0 1em;
+  font-size: 120%;
 }
 
 p.kudos {
