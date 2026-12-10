@@ -66,8 +66,14 @@ div.preface.group {
   text-align: center;
 }
 
+li.own.work.blurb,
 li.blurb {
   padding: 2em 1em 1em;
+  background: url("https://64.media.tumblr.com/fe41ac3bc1720a8638af7fdaaa53eb39/c5084503a09efd46-fc/s250x400/ed810675195c0e8d5682159c09755542d4368297.png") #f4eee2;
+  background-size: 70px auto;
+  background-position-x: left;
+  background-position-y: top;
+  background-repeat: no-repeat;
 }
 
 div.chapter.preface.group h3.title {
@@ -104,7 +110,7 @@ dl.meta {
 }
 
 #workskin {
-  background: url("https://64.media.tumblr.com/e6a70d3fb36f5bbcfe220d5f1bd8d490/82dcfc115c9c0bb4-dd/s500x750/1e5409999c76f6e358ec9937149613584719ddd2.png");
+  background: url("https://64.media.tumblr.com/d60e65ac4ff03c426fe02c08cebbfd31/c5084503a09efd46-da/s500x750/7c505fbc92808e522ea44a7feb399c5be998a8e0.png");
   background-size: 166px auto;
   background-position-x: center;
   background-position-y: top;
