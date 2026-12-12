@@ -858,6 +858,12 @@ h3 {
   color: #FFFFFF !important;
 }
 
+.splash .favorite li:nth-of-type(2n+1) a::before,
+.splash .favorite li:nth-of-type(2n+2) a::before {
+  letter-spacing: 0.1em;
+  content: "✶ ";
+}
+
 .splash .news h4 {
   font-weight: bold;
 }
